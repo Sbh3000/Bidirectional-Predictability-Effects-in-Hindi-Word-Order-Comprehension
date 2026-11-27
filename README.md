@@ -78,8 +78,9 @@ The data are not redistributed here. To run the pipeline you need:
 - **Reference–variant pairs**: preverbal constituents of each HUTB reference
   are permuted with the tree linearizer of
   <https://github.com/TanviKandalla/Spoken-Hindi-Project>; see §3.1 of the paper.
-- **Human judgments** (§4.5): reused from prior work (Ranjan et al., 2022;
-  Ranjan and van Schijndel, 2024) and not included.
+- **Human judgments** (§4.5): reused from the forced-choice study of
+  Ranjan et al. (2022), *Discourse Context Predictability Effects in Hindi
+  Word Order* (EMNLP 2022), and not included.
 
 ### Expected folder layout
 
