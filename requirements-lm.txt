@@ -1,0 +1,11 @@
+# MuRIL fine-tuning and surprisal extraction (02_language_models/)
+# Python 3.10, CUDA 11.8 (NVIDIA RTX 2080 Ti)
+torch==2.7.1
+transformers==4.57.3
+tokenizers==0.22.1
+datasets==4.4.2
+accelerate==1.12.0
+numpy==2.2.6
+pandas==2.3.3
+tqdm==4.67.1
+wandb==0.23.1

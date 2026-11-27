@@ -1,0 +1,16 @@
+# Data, checkpoints and generated outputs are not part of this repository
+__pycache__/
+*.pyc
+*.csv
+*.json
+*.jsonl
+*.npz
+*.conllu
+*.xlsx
+*.pt
+*.bin
+*.safetensors
+08_camera_ready/gpt2hi/
+outputs/
+wandb/
+.venv/
