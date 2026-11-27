@@ -121,3 +121,9 @@ argument).
 - The GPT-2 fine-tuning and surprisal-extraction code. The GPT-2 settings are
   listed in Appendix B of the paper.
 - Fine-tuned checkpoints and the Joachims-transformed feature matrices.
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). The license covers
+the code in this repository only, not the datasets or models it uses, which
+remain under their own licenses.
